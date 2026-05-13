@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Robin 👋
 
-<!--
-**RobinMaharjanGH/RobinMaharjanGH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an entry-level Cybersecurity Analyst transitioning from a data-focused background. I specialize in network security foundations, endpoint defense, and implementing security frameworks to protect business infrastructure.
 
-Here are some ideas to get you started:
+## 🛡️ Technical Skills & Certifications
+- **Core Knowledge:** Identity & Access Management (IAM), Incident Response, Log Analysis, Vulnerability Management.
+- **Tools:** Splunk (In Progress), Cisco Endpoint Security, Linux CLI, Python for Automation.
+- **Certifications:** CompTIA Security+ (Preparing to sit)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Featured Projects
+*   [CompTIA CySA+ Security Operations Labs](./active-directory-lab) - Configured a secure Windows Server environment, monitored brute-force attempts.
+*   [Automate Cybersecurity Tasks with Python](./python-security-tools) - Developed automated scripts to update access control lists and enforce identity and access management (IAM) controls.
+
+## 📬 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/robin-maharjan-0851748b/
+- Email: robinmaharjan111@gmail.com
