@@ -5,7 +5,7 @@ I am an entry-level Cybersecurity Analyst transitioning from a data-focused back
 ## 🛡️ Technical Skills & Certifications
 - **Core Knowledge:** Identity & Access Management (IAM), Incident Response, Log Analysis, Vulnerability Management.
 - **Tools:** Splunk (In Progress), Cisco Endpoint Security, Linux CLI, Python for Automation.
-- **Certifications:** CompTIA Security+ (Preparing to sit)
+- **CompTIA CySA+ (Certified, June 2026)
 
 ## 📁 Featured Projects
 *   [CompTIA CySA+ Security Operations Labs](./active-directory-lab) - Configured a secure Windows Server environment, monitored brute-force attempts.
